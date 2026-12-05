@@ -56,7 +56,7 @@ Backend and AI Application Developer specializing in Python backend architecture
 
 | Credential | Institution | Period | Details |
 | ----- | ----- | ----- | ----- |
-| **B.Sc. in Radiology & Imaging Technology** | Bangladesh University of Health Sciences (BUHS), Dhaka | Jun 2023 – Aug 2027 (Expected) | Medical Imaging Signal Processing, Computational Analysis, Mathematical Modeling, Diagnostic Instrumentation Physics |
+| **B.Sc. in Radiology & Imaging Technology** | Bangladesh University of Health Sciences (BUHS), Dhaka | Jun 2023 – Aug 2027 (Expected) | Medical Imaging Signal Processing, Mathematical Modeling |
 | **Higher Secondary Certificate (HSC), Science** | Fulpur Government College, Mymensingh | Jul 2015 – Mar 2020 | Core coursework in Mathematics, Physics, Chemistry, and Information Technology |
 | **Data Analytics in the AI Era** | Grameenphone Academy | Completed | Data ingestion pipelines, statistical analysis, and modern AI-driven decision workflows |
 
