@@ -1,5 +1,3 @@
-**Dhaka, Bangladesh** • +880 1758-175997 • [] (https://linkedin.com/in/rifatjahanazad)
-
 ## Professional Summary
 
 Backend and AI Application Developer specializing in Python backend architectures, REST API engineering, and LLM-driven agentic pipelines. Experienced in designing deterministic prompting systems, structured JSON data extraction schemas, and asynchronous workflow automations using FastAPI, PostgreSQL, Selenium, and Playwright. Proven track record leading dataset operations for computer vision models, optimizing ETL pipelines, and deploying full-stack AI web applications with multi-provider model routing.
