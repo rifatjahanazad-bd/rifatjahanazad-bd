@@ -1,4 +1,4 @@
-**Dhaka, Bangladesh** • +880 1758-175997 • [rifat.j.azad@gmail.com](mailto:rifat.j.azad@gmail.com)
+**Dhaka, Bangladesh** • +880 1758-175997 • [](https://linkedin.com/in/rifatjahanazad)
 
 ## Professional Summary
 
